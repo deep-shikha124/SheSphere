@@ -18,6 +18,7 @@ public class Painting {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @NotBlank
     @Column(nullable = false)
     private String title;
 
@@ -25,6 +26,7 @@ public class Painting {
     private String description;
 
     @Column(nullable = false)
+    @NotNuLL
     private String imageUrl;
 
     private String artistName;
